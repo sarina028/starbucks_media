@@ -1,0 +1,651 @@
+div.wrapper {
+  width: 100%;
+}
+/*div menu*/
+div.wrapper > div.menu {
+  width: 100%;
+  height: 95px;
+  display: flex;
+  flex-flow: row column;
+  justify-items: center;
+  align-items: center;
+}
+
+div.wrapper > div.menu > div.meun-lg-xl {
+  display: none;
+}
+
+div.wrapper > div.menu > div.logo {
+  width: 200px;
+  height: 95px;
+}
+
+div.wrapper > div.menu > div.logo > svg {
+  margin-left: 30px;
+  margin-top: 10px;
+  width: 50px;
+  height: 70px;
+  cursor: pointer;
+}
+
+div.wrapper > div.menu > div.menu-md-sm {
+  width: 600px;
+  height: 95px;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo {
+  width: 30px;
+  height: 50px;
+  margin-left: 90%;
+  margin-top: 20px;
+  padding-top: 10px;
+  cursor: pointer;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.line {
+  width: 80%;
+  height: 2px;
+  background-color: black;
+  margin: 5px auto;
+  transition: 500ms;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu {
+  width: 75vw;
+  height: 0px;
+  background-color: beige;
+  position: absolute;
+  right: 0;
+  top: 95px;
+  overflow: hidden;
+  transition: 500px;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo:hover > div.smeunu {
+  height: 500px;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu > ul {
+  width: 100%;
+  height: 100%;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu > ul > hr {
+  width: 80%;
+  margin-top: 50px;
+  margin-left: 50px;
+  color: gray;
+  size: 20px;
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo
+  > div.smeunu
+  > ul
+  > a:nth-last-of-type(1) {
+  width: 20px;
+  height: 20px;
+  background-color: rgb(0, 0, 0);
+  line-height: 115px;
+  font-family: stre;
+  font-size: 19px;
+  color: rgb(255, 255, 255);
+  padding: 5px 15px;
+  border-radius: 20px;
+  transition: 500ms;
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo
+  > div.smeunu
+  > ul
+  > a:nth-last-of-type(1):hover {
+  background-color: #4c4c4c;
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo
+  > div.smeunu
+  > ul
+  > a:nth-last-of-type(2) {
+  width: 20px;
+  height: 20px;
+  background-color: rgb(255, 255, 255);
+  line-height: 115px;
+  font-family: stre;
+  font-size: 19px;
+  color: black;
+  padding: 5px 15px;
+  border-radius: 20px;
+  margin-left: 20px;
+  border: 2px solid;
+  transition: 500ms;
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo
+  > div.smeunu
+  > ul
+  > a:nth-last-of-type(2):hover {
+  background-color: #e5e5e5;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu > ul > i {
+  display: block;
+  font-size: 20px;
+  margin-left: 20px;
+  transition: 500ms;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu > ul > i:hover {
+  color: #006241;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu > ul > li {
+  margin-bottom: 3px;
+  margin-top: 50px;
+  line-height: 7px;
+}
+
+div.wrapper > div.menu > div.menu-md-sm > div.logo > div.smeunu > ul > li > a {
+  color: black;
+  font-size: 20px;
+  font-family: stre;
+  padding: 20px;
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo:hover
+  > div.line:nth-of-type(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo:hover
+  > div.line:nth-of-type(2) {
+  opacity: 0;
+}
+
+div.wrapper
+  > div.menu
+  > div.menu-md-sm
+  > div.logo:hover
+  > div.line:nth-of-type(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/*div box 1*/
+div.wrapper > div.box1 {
+  width: 100%;
+  height: 100px;
+  background-color: #293a26;
+  display: flex;
+  flex-flow: row column;
+  justify-items: center;
+  align-items: center;
+}
+
+div.wrapper > div.box1 > span {
+  text-align: center;
+  padding: auto;
+  font-size: 25px;
+  color: whitesmoke;
+}
+
+div.wrapper > div.box1 > svg {
+  width: 50px;
+  height: 40px;
+  margin-left: 30%;
+}
+
+/*div box 2*/
+div.wrapper > div.box2 {
+  width: 100%;
+  height: 800px;
+  background-color: #f8f0e5;
+  margin-top: 20px;
+}
+
+div.wrapper > div.box2 > div.img {
+  width: 100%;
+  height: 400px;
+}
+
+div.wrapper > div.box2 > div.img > img {
+  width: 100%;
+  height: 100%;
+}
+
+div.wrapper > div.box2 > div.text {
+  width: 100%;
+  height: 400px;
+  text-align: center;
+  padding: 60px;
+  line-height: 50px;
+}
+
+div.wrapper > div.box2 > div.text > h2 {
+  font-size: 30px;
+  font-family: stre;
+  color: #5f4633;
+}
+
+div.wrapper > div.box2 > div.text > p {
+  line-height: 30px;
+  margin-top: 10px;
+  color: #5f4633;
+  font-family: stre;
+}
+
+div.wrapper > div.box2 > div.text > a {
+  padding: 12px;
+  background-color: #188259;
+  line-height: 180px;
+  border-radius: 20px;
+  font-size: 15px;
+  color: whitesmoke;
+  font-family: stre;
+  transition: 500ms;
+}
+
+div.wrapper > div.box2 > div.text > a:hover {
+  background-color: #2fa97a;
+}
+
+/*div box 3*/
+
+div.wrapper > div.box3 {
+  width: 100%;
+  height: 800px;
+  background-color: #f8f0e5;
+  margin-top: 20px;
+}
+
+div.wrapper > div.box3 > div.img {
+  width: 100%;
+  height: 400px;
+}
+
+div.wrapper > div.box3 > div.img > img {
+  width: 100%;
+  height: 100%;
+}
+
+div.wrapper > div.box3 > div.text {
+  width: 100%;
+  height: 400px;
+  text-align: center;
+  padding: 60px;
+  line-height: 50px;
+}
+
+div.wrapper > div.box3 > div.text > h2 {
+  font-size: 30px;
+  font-family: stre;
+  color: #006242;
+}
+
+div.wrapper > div.box3 > div.text > p {
+  line-height: 30px;
+  margin-top: 10px;
+  color: #006242;
+  font-family: stre;
+}
+
+div.wrapper > div.box3 > div.text > a {
+  padding: 12px;
+  background-color: #f8f0e5;
+  line-height: 180px;
+  border-radius: 20px;
+  font-size: 15px;
+  border: 1px solid #006242;
+  font-family: stre;
+  color: #006242;
+  transition: 500ms;
+}
+div.wrapper > div.box3 > div.text > a:hover {
+  background-color: #c2c5c2;
+}
+
+/*div box 4*/
+
+div.wrapper > div.box4 {
+  width: 100%;
+  height: 800px;
+  background-color: #32462f;
+  margin-top: 20px;
+}
+
+div.wrapper > div.box4 > div.img {
+  width: 100%;
+  height: 400px;
+}
+
+div.wrapper > div.box4 > div.img > img {
+  width: 100%;
+  height: 100%;
+}
+
+div.wrapper > div.box4 > div.text {
+  width: 100%;
+  height: 400px;
+  text-align: center;
+  padding: 60px;
+  line-height: 50px;
+}
+
+div.wrapper > div.box4 > div.text > h2 {
+  font-size: 30px;
+  font-family: stre;
+  color: #ffffff;
+}
+
+div.wrapper > div.box4 > div.text > p {
+  line-height: 30px;
+  margin-top: 10px;
+  color: #ffffff;
+  font-family: stre;
+}
+
+div.wrapper > div.box4 > div.text > a {
+  padding: 12px;
+  background-color: #32462f;
+  line-height: 180px;
+  border-radius: 20px;
+  font-size: 15px;
+  color: whitesmoke;
+  font-family: stre;
+  border: 1px solid #ffffff;
+  transition: 500ms;
+}
+div.wrapper > div.box4 > div.text > a:hover {
+  background-color: #166346;
+}
+
+/*div box 5*/
+
+div.wrapper > div.box5 {
+  width: 100%;
+  height: 800px;
+  background-color: #61381c;
+  margin-top: 20px;
+}
+
+div.wrapper > div.box5 > div.img {
+  width: 100%;
+  height: 400px;
+}
+
+div.wrapper > div.box5 > div.img > img {
+  width: 100%;
+  height: 100%;
+}
+
+div.wrapper > div.box5 > div.text {
+  width: 100%;
+  height: 400px;
+  text-align: center;
+  padding: 60px;
+  line-height: 50px;
+}
+
+div.wrapper > div.box5 > div.text > h2 {
+  font-size: 30px;
+  font-family: stre;
+  color: #ffffff;
+}
+
+div.wrapper > div.box5 > div.text > p {
+  line-height: 30px;
+  margin-top: 10px;
+  color: #ffffff;
+  font-family: stre;
+}
+
+div.wrapper > div.box5 > div.text > a {
+  padding: 12px;
+  background-color: #61381c;
+  line-height: 180px;
+  border-radius: 20px;
+  font-size: 15px;
+  border: 1px solid #ffffff;
+  font-family: stre;
+  color: #ffffff;
+  transition: 500ms;
+}
+div.wrapper > div.box5 > div.text > a:hover {
+  background-color: #996039;
+}
+/*div box 6*/
+
+div.wrapper > div.box6 {
+  width: 100%;
+  height: 800px;
+  background-color: #32462f;
+  margin-top: 20px;
+}
+
+div.wrapper > div.box6 > div.img {
+  width: 100%;
+  height: 400px;
+}
+
+div.wrapper > div.box6 > div.img > img {
+  width: 100%;
+  height: 100%;
+}
+
+div.wrapper > div.box6 > div.text {
+  width: 100%;
+  height: 400px;
+  text-align: center;
+  padding: 60px;
+  line-height: 50px;
+}
+
+div.wrapper > div.box6 > div.text > h2 {
+  font-size: 30px;
+  font-family: stre;
+  color: #ffffff;
+}
+
+div.wrapper > div.box6 > div.text > p {
+  line-height: 30px;
+  margin-top: 10px;
+  color: #ffffff;
+  font-family: stre;
+}
+
+div.wrapper > div.box6 > div.text > a {
+  padding: 12px;
+  background-color: #32462f;
+  line-height: 180px;
+  border-radius: 20px;
+  font-size: 15px;
+  color: whitesmoke;
+  font-family: stre;
+  border: 1px solid #ffffff;
+  transition: 500ms;
+}
+div.wrapper > div.box6 > div.text > a:hover {
+  background-color: #166346;
+}
+
+/*div part*/
+div.wrapper > div.part {
+  width: 100%;
+  height: 500px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+div.wrapper > div.part > p:nth-of-type(1) {
+  padding: 50px;
+}
+
+div.wrapper > div.part > p:nth-of-type(2) {
+  padding: 50px;
+}
+
+/*footer*/
+
+footer {
+  font-size: 14px;
+  letter-spacing: 1.2px;
+  font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+  box-shadow: 0 0 5px grey;
+}
+
+footer > .sec1 {
+  margin: 0 auto;
+}
+
+footer > .sec1 > .l1,
+footer > .sec1 > .l2,
+footer > .sec1 > .l3,
+footer > .sec1 > .l4,
+footer > .sec1 > .l5 {
+  padding: 25px 0;
+  margin-left: 19px;
+}
+
+footer > .sec1 > .l1 > div,
+footer > .sec1 > .l2 > div,
+footer > .sec1 > .l3 > div,
+footer > .sec1 > .l4 > div,
+footer > .sec1 > .l5 > div {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  cursor: pointer;
+}
+
+footer > .sec1 > .l1 > h2,
+footer > .sec1 > .l2 > h2,
+footer > .sec1 > .l3 > h2,
+footer > .sec1 > .l4 > h2,
+footer > .sec1 > .l5 > h2 {
+  font-size: 19px;
+  font-weight: 400;
+}
+
+footer > .sec1 > .l1 > ul,
+footer > .sec1 > .l2 > ul,
+footer > .sec1 > .l3 > ul,
+footer > .sec1 > .l4 > ul,
+footer > .sec1 > .l5 > ul {
+  width: 100%;
+  height: 0px;
+  position: relative;
+  left: 0px;
+  overflow: hidden;
+  transition: 500ms;
+}
+
+footer > .sec1 > .l1 > ul > li,
+footer > .sec1 > .l2 > ul > li,
+footer > .sec1 > .l3 > ul > li,
+footer > .sec1 > .l4 > ul > li,
+footer > .sec1 > .l5 > ul > li {
+  padding: 5px;
+  font-size: 16px;
+  margin: 25px 0;
+}
+
+footer > .sec1 > .l1 > ul > li > a,
+footer > .sec1 > .l2 > ul > li > a,
+footer > .sec1 > .l3 > ul > li > a,
+footer > .sec1 > .l4 > ul > li > a,
+footer > .sec1 > .l5 > ul > li > a {
+  color: #00000094;
+}
+footer > .sec1 > .l1 > ul > li > a:hover,
+footer > .sec1 > .l2 > ul > li > a:hover,
+footer > .sec1 > .l3 > ul > li > a:hover,
+footer > .sec1 > .l4 > ul > li > a:hover,
+footer > .sec1 > .l5 > ul > li > a:hover {
+  color: #000000;
+}
+
+footer > .sec1 > .l1:hover > ul,
+footer > .sec1 > .l2:hover > ul,
+footer > .sec1 > .l3:hover > ul,
+footer > .sec1 > .l4:hover > ul,
+footer > .sec1 > .l5:hover > ul {
+  height: 350px;
+}
+
+footer > .hrr {
+  display: flex;
+  justify-content: center;
+}
+footer > .hrr > hr {
+  color: rgba(128, 128, 128, 0.342);
+  width: 85%;
+}
+
+/*footer part 2*/
+
+div.test5 {
+  width: 100%;
+}
+div.test5 > div.l {
+  width: 100%;
+  height: 500px;
+}
+div.test5 > div.l > div.l1 {
+  width: 500px;
+  height: 100px;
+}
+div.test5 > div.l > div.l1 > ul {
+  list-style: none;
+  display: flex;
+  height: 150px;
+  width: 100%;
+}
+div.test5 > div.l > div.l1 > ul > li {
+  position: relative;
+  width: 50px;
+  height: 50px;
+}
+
+div.test5 > div.l > div.l1 > ul > li > a > svg {
+  margin-top: 40px;
+  margin-left: 70px;
+  color: #000000;
+}
+
+div.test5 > div.l > div.l2 > ul {
+  width: 500px;
+  height: 400px;
+}
+div.test5 > div.l > div.l2 > ul > li {
+  margin-left: 50px;
+  line-height: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 19px;
+  margin-top: 2px;
+}
+div.test5 > div.l > div.l2 > ul > li > a {
+  color: #000000;
+}
+div.test5 > div.l > div.l2 > ul > li > a:hover {
+  text-decoration: underline;
+}
+
+div.test5 > div.l > p {
+  margin-left: 50px;
+  color: #787878;
+}

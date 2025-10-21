@@ -1,0 +1,22 @@
+@font-face {
+    font-family: str;
+    src: url(../font/SoDoSans-Bold.49f6eaa3.woff);
+}
+
+@font-face {
+    font-family: stre;
+    src: url(../font/SoDoSans-SemiBold.6aebdeb6.woff);
+}
+
+@font-face {
+    font-family: strea;
+    src: url(../font/SoDoSans-SemiBold.6aebdeb6.woff);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
